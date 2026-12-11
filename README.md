@@ -8,7 +8,7 @@ I turn messy user problems into shipped products. I write the PRD, and then I bu
 - 🚀 Took **Brandfolio AI** from 0→1: a two-sided platform connecting early-stage brands with creators
 - 🧠 **[15 product case studies](https://portfolio-rahul-lilac.vercel.app)**: PRDs, teardowns, research and go-to-market plans
 
-**[Portfolio](https://portfolio-rahul-lilac.vercel.app)** · **[Resume](https://drive.google.com/file/d/15-ApOpcG2wX_p5xWnwcSc9QfDOrUg-vU/view?usp=sharing)** · **[LinkedIn](https://www.linkedin.com/in/rahul-de-3040a71a0)** · **[Case studies](https://portfolio-rahul-lilac.vercel.app)** · derahul2003@gmail.com
+**[Portfolio](https://portfolio-rahul-lilac.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/rahul-de-3040a71a0)** · **[Case studies](https://portfolio-rahul-lilac.vercel.app)** · derahul2003@gmail.com
 
 ---
 
