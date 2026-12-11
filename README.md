@@ -6,9 +6,9 @@ I turn messy user problems into shipped products. I write the PRD, and then I bu
 
 - 📈 Drove **+30% session duration** and **+20% retention** on Indus App Store (short videos, reviews, dark mode)
 - 🚀 Took **Brandfolio AI** from 0→1: a two-sided platform connecting early-stage brands with creators
-- 🧠 **15 product case studies**: PRDs, teardowns, research and go-to-market plans
+- 🧠 **[15 product case studies](https://portfolio-rahul-lilac.vercel.app)**: PRDs, teardowns, research and go-to-market plans
 
-**[Portfolio](https://portfolio-rahul-lilac.vercel.app)** · **[Resume](https://drive.google.com/file/d/15-ApOpcG2wX_p5xWnwcSc9QfDOrUg-vU/view?usp=sharing)** · **[LinkedIn](https://www.linkedin.com/in/rahul-de-3040a71a0)** · **[Case studies (Notion)](https://grape-frog-a9c.notion.site/Rahul-de-26363e415d3880919846df2ca2bbb7ba)** · derahul2003@gmail.com
+**[Portfolio](https://portfolio-rahul-lilac.vercel.app)** · **[Resume](https://drive.google.com/file/d/15-ApOpcG2wX_p5xWnwcSc9QfDOrUg-vU/view?usp=sharing)** · **[LinkedIn](https://www.linkedin.com/in/rahul-de-3040a71a0)** · **[Case studies](https://portfolio-rahul-lilac.vercel.app)** · derahul2003@gmail.com
 
 ---
 
@@ -22,7 +22,7 @@ I turn messy user problems into shipped products. I write the PRD, and then I bu
 | **Swiggy Campus Meal Pass** | Food for Thought 2.0 entry: group meals for hostel students with prepaid wallets, rider pooling and AI complaint checks, as a 12-step clickable prototype | Product strategy, prototyping, ops thinking | Private until Swiggy approves |
 | **PM Portfolio** | My portfolio site, where 24 AI-agent cursors build the page as you scroll | Storytelling, craft | [Live](https://portfolio-rahul-lilac.vercel.app) · [Code](https://github.com/iamrahulde/pm-portfolio) |
 
-## 📚 Selected case studies
+## 📚 [Selected case studies](https://portfolio-rahul-lilac.vercel.app)
 
 - **New feature PRDs:** WoCo goal-management module (target: 60% less manual HR tracking) · Smart spending insights for UPI apps
 - **Teardowns:** Temu onboarding and trust · UPI payment system · UdChalo
