@@ -17,10 +17,10 @@ I turn messy user problems into shipped products. I write the PRD, and then I bu
 | Product | Problem → what I shipped | PM skills shown | Links |
 |---|---|---|---|
 | **Gatepass** | Developers lose days waiting on OAuth approvals. Built step-by-step guides with real wait times, failure fixes and agent-vs-human steps, plus an AI agent that writes a guide for any app | User research, information design, AI agents | [Live](https://oauth-assignment.vercel.app) |
-| **BakBak Bots** | Hackathon build: vent by voice to a parody celebrity "therapist" and leave with a shareable prescription. Strict scope rules, crisis handling, and a 198-message test set (198/198 pass) | Scoping, guardrails, evaluation, shipping fast | [Live](https://emergent-hack.vercel.app) · [Code](https://github.com/rahul002xxfsh/bakbak-bots-ai-therapist) |
+| **BakBak Bots** | Hackathon build: vent by voice to a parody celebrity "therapist" and leave with a shareable prescription. Strict scope rules, crisis handling, and a 198-message test set (198/198 pass) | Scoping, guardrails, evaluation, shipping fast | [Live](https://emergent-hack.vercel.app) · [Code](https://github.com/iamrahulde/bakbak-bots-ai-therapist) |
 | **Unit Economics Engine** | Works out any business's unit economics and projects P&L under pricing and cost scenarios: elasticity, break-even, MR = MC pricing, forecasting | Pricing, business cases, metrics | [Live](https://unit-economics-engine.vercel.app) |
 | **Swiggy Campus Meal Pass** | Food for Thought 2.0 entry: group meals for hostel students with prepaid wallets, rider pooling and AI complaint checks, as a 12-step clickable prototype | Product strategy, prototyping, ops thinking | Private until Swiggy approves |
-| **PM Portfolio** | My portfolio site, where 24 AI-agent cursors build the page as you scroll | Storytelling, craft | [Live](https://portfolio-rahul-lilac.vercel.app) · [Code](https://github.com/rahul002xxfsh/pm-portfolio) |
+| **PM Portfolio** | My portfolio site, where 24 AI-agent cursors build the page as you scroll | Storytelling, craft | [Live](https://portfolio-rahul-lilac.vercel.app) · [Code](https://github.com/iamrahulde/pm-portfolio) |
 
 ## 📚 Selected case studies
 
